@@ -13,7 +13,7 @@
     <img alt="Tailwind CSS 3.4" src="https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
   </p>
 
-  <p><a href="#turkish"><strong>Türkçe</strong></a> · <a href="#english"><strong>English</strong></a></p>
+  <p><a href="https://kariyol.vercel.app/"><strong>Canlı Demo</strong></a> · <a href="#turkish"><strong>Türkçe</strong></a> · <a href="#english"><strong>English</strong></a></p>
 </div>
 
 ---
