@@ -120,8 +120,12 @@ Final validation:
   `/cv/example`, `/robots.txt`, `/sitemap.xml`, `/og-image.png`, and
   `/api/ai/status` returned HTTP 200; an unknown path returned HTTP 404.
 - Generated HTML confirmed unique public page titles/canonicals, noindex on
-  dashboard/settings/CV editor, home-page JSON-LD, and Twitter/Open Graph tags.
-  `public/og-image.png` is a valid 1200×630 PNG.
+  dashboard/settings/CV editor, home-page JSON-LD, and page-specific
+  Twitter/Open Graph tags. The home page emits `og:locale=tr_TR`,
+  `og:image=https://kariyol.vercel.app/og-image.png`, image width/height
+  `1200×630`, and `twitter:card=summary_large_image`.
+- `public/og-image.png` is a valid 1200×630 PNG; the production build serves it
+  as `image/png`.
 - The final Vercel deployment was checked at `https://kariyol.vercel.app`:
   `/`, `/privacy`, `/dashboard`, `/settings`, `/cv/example`, `/robots.txt`,
   `/sitemap.xml`, and `/og-image.png` returned HTTP 200; an unknown path

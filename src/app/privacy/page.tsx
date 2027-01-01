@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { AppShell } from "@/components/layout/app-shell";
 import { PrivacyNotice } from "@/components/privacy/privacy-notice";
-import { siteUrl } from "@/lib/site";
+import { siteUrl, socialShareImage } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Gizlilik Bildirimi ve Veri Kullanımı",
@@ -11,15 +11,21 @@ export const metadata: Metadata = {
     canonical: "/privacy",
   },
   openGraph: {
+    type: "website",
+    locale: "tr_TR",
+    siteName: "Kariyol",
     url: new URL("/privacy", siteUrl),
     title: "Gizlilik Bildirimi ve Veri Kullanımı | Kariyol",
     description:
       "Kariyol'da CV verilerinin yerel saklanması, yedekleme ve isteğe bağlı AI işlemleri hakkında bilgi.",
+    images: [socialShareImage],
   },
   twitter: {
+    card: "summary_large_image",
     title: "Gizlilik Bildirimi ve Veri Kullanımı | Kariyol",
     description:
       "Kariyol'da CV verilerinin yerel saklanması, yedekleme ve isteğe bağlı AI işlemleri hakkında bilgi.",
+    images: [{ url: socialShareImage.url, alt: socialShareImage.alt }],
   },
 };
 

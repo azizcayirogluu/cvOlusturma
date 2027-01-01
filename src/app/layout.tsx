@@ -12,34 +12,6 @@ export const metadata: Metadata = {
   description:
     "Ücretsiz CV oluşturun, 10 profesyonel şablonu deneyin ve özgeçmişinizi PDF indirin. Hesap gerekmez; CV'niz varsayılan olarak cihazınızda kalır.",
   applicationName: "Kariyol",
-  openGraph: {
-    type: "website",
-    locale: "tr_TR",
-    siteName: "Kariyol",
-    title: "Ücretsiz CV Hazırlama ve Oluşturma | Kariyol",
-    description:
-      "Ücretsiz CV oluşturun, profesyonel şablonlarda düzenleyin ve PDF indirin. Hesap gerekmez; CV'niz varsayılan olarak cihazınızda saklanır.",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Kariyol — ücretsiz CV hazırlama ve oluşturma",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Ücretsiz CV Hazırlama ve Oluşturma | Kariyol",
-    description:
-      "Ücretsiz CV oluşturun, profesyonel şablonlarda düzenleyin ve PDF indirin.",
-    images: [
-      {
-        url: "/og-image.png",
-        alt: "Kariyol — ücretsiz CV hazırlama ve oluşturma",
-      },
-    ],
-  },
   robots: {
     index: !isPreviewDeployment,
     follow: true,
