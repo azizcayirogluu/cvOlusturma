@@ -1,131 +1,145 @@
 <div align="center">
-  <img src="public/favicon.svg" alt="Kariyol logo" width="72" height="72" />
+  <img src="public/favicon.svg" alt="Kariyol logosu" width="88" height="88" />
+
   <h1>Kariyol</h1>
-  <p><strong>Kariyerinizde güvenli bir yol.</strong></p>
-  <p>Kontrolü sizde olan, gizlilik odaklı bir CV oluşturucu.</p>
+
+  <p><strong>Kariyerinizde güvenli bir yol.</strong><br />
+  Hesap gerektirmeyen, gizlilik odaklı CV oluşturma platformu.</p>
+
   <p>
-    <a href="#turkish">Türkçe</a> ·
-    <a href="#english">English</a> ·
-    <a href="#ekran-görüntüleri">Ekran görüntüleri</a> ·
-    <a href="#screenshots">Screenshots</a>
+    <img alt="Next.js 15" src="https://img.shields.io/badge/Next.js-15-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+    <img alt="React 19" src="https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white" />
+    <img alt="TypeScript 5.8" src="https://img.shields.io/badge/TypeScript-5.8-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+    <img alt="Tailwind CSS 3.4" src="https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
   </p>
-  <p>
-    <img alt="Next.js 15" src="https://img.shields.io/badge/Next.js-15-000000?logo=nextdotjs&logoColor=white" />
-    <img alt="React 19" src="https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white" />
-    <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white" />
-    <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?logo=tailwindcss&logoColor=white" />
-  </p>
+
+  <p><a href="#turkish"><strong>Türkçe</strong></a> · <a href="#english"><strong>English</strong></a></p>
 </div>
+
+---
 
 <a id="turkish"></a>
 
-> **Demo:** A public demo URL is not configured in this repository. Run Kariyol locally using the instructions below.
+## Genel Bakış
 
-## İçindekiler
+Kariyol; CV oluşturma, düzenleme, canlı A4 önizleme ve PDF dışa aktarma adımlarını tek bir web uygulamasında birleştirir. CV kayıtları ve uygulama ayarları tarayıcınızda saklanır. Arayüz dili (Türkçe / İngilizce) ile CV belgesinin dili birbirinden bağımsız seçilir.
 
-- [Ekran görüntüleri](#ekran-görüntüleri)
-- [Kariyol hakkında](#kariyol-hakkında)
-- [Özellikler](#özellikler)
-- [Gizlilik yaklaşımı](#gizlilik-yaklaşımı)
-- [Teknoloji yığını](#teknoloji-yığını)
-- [Mimari ve proje yapısı](#mimari-ve-proje-yapısı)
-- [Başlarken](#başlarken)
-- [Ortam değişkenleri](#ortam-değişkenleri)
-- [Geliştirme ve kontroller](#geliştirme-ve-kontroller)
-- [Yol haritası](#yol-haritası)
-- [Katkıda bulunma](#katkıda-bulunma)
-- [Lisans ve proje sahibi](#lisans-ve-proje-sahibi)
-- [English](#english)
+| 🔒 Gizlilik odaklı | 📄 10 profesyonel şablon | 🤖 İsteğe bağlı yapay zekâ |
+| :---: | :---: | :---: |
+| Hesap yok, veriler tarayıcıda | Canlı A4 önizleme ve PDF | Metin iyileştirme, analiz, ilan eşleştirme |
 
-## Ekran görüntüleri
-
-Görseller, `http://localhost:3000` üzerinde çalışan uygulamadan alınmıştır.
-
-| Landing page — masaüstü | Landing page — mobil (430 px) |
-| ------------------------------------------------------------------------ | ---------------------------------------------------------------------- |
-| ![Kariyol landing page on desktop](docs/screenshots/landing-desktop.png) | ![Kariyol landing page on mobile](docs/screenshots/landing-mobile.png) |
-
-| Dashboard                                            | CV oluşturma penceresi                                     |
-| ---------------------------------------------------- | ---------------------------------------------------------- |
-| ![Kariyol dashboard](docs/screenshots/dashboard.png) | ![Create CV dialog](docs/screenshots/create-cv-dialog.png) |
-
-| CV editörü — masaüstü                                           | CV editörü — mobil                                            |
-| --------------------------------------------------------------- | ------------------------------------------------------------- |
-| ![CV editor on desktop](docs/screenshots/cv-editor-desktop.png) | ![CV editor on mobile](docs/screenshots/cv-editor-mobile.png) |
-
-| Canlı A4 önizleme                                        | Şablon galerisi                                               |
-| -------------------------------------------------------- | ------------------------------------------------------------- |
-| ![Live A4 preview](docs/screenshots/a4-live-preview.png) | ![CV template gallery](docs/screenshots/template-gallery.png) |
-
-| Kariyol AI                                             | Ayarlar                                            |
-| ------------------------------------------------------ | -------------------------------------------------- |
-| ![Kariyol AI section](docs/screenshots/kariyol-ai.png) | ![Kariyol settings](docs/screenshots/settings.png) |
-
-## Kariyol hakkında
-
-Kariyol, kullanıcıların CV oluşturup düzenlemesine, farklı A4 şablonlarında önizlemesine ve PDF olarak indirmesine yardımcı olan bir web uygulamasıdır. Hesap açmadan kullanılabilir; CV ve uygulama ayarları tarayıcının yerel veritabanında saklanır.
-
-Uygulama, CV hazırlama ve dışa aktarma akışını tek yerde sunar. Türkçe ve İngilizce arayüzün yanı sıra CV belgesi için ayrı bir dil seçimi bulunur.
+**İçindekiler:** [Özellikler](#özellikler) · [Ekran Görüntüleri](#ekran-görüntüleri) · [Gizlilik](#gizlilik-ve-veri-işleme) · [Mimari](#mimari) · [Kurulum](#kurulum) · [Yapılandırma](#yapılandırma) · [Katkı](#katkıda-bulunma) · [Lisans](#lisans)
 
 ## Özellikler
 
-- CV oluşturma, düzenleme, çoğaltma, yeniden adlandırma ve yönetme
-- ATS Classic, Modern Professional, Executive, Minimal, Creative, Academic, Compact, Corporate, Nordic ve Timeline olmak üzere **10 CV şablonu**
-- Düzenleme sırasında canlı A4 önizleme ve önizleme yakınlaştırma kontrolleri
-- PDF indirme
-- Türkçe ve İngilizce arayüz ile bağımsız CV dili seçimi
-- CV ve ayarları tarayıcıda yerel saklama; otomatik kaydetme
-- JSON yedekleme, içe aktarma ve geri yükleme
-- İsteğe bağlı Kariyol AI ile CV metni iyileştirme, analiz ve iş ilanıyla eşleştirme
-- Farklı ekran boyutlarına uyum sağlayan web arayüzü
+| Alan | Yetenekler |
+| --- | --- |
+| **CV yönetimi** | Oluşturma, düzenleme, çoğaltma, yeniden adlandırma |
+| **Şablonlar** | ATS Classic, Modern Professional, Executive, Minimal, Creative, Academic, Compact, Corporate, Nordic, Timeline |
+| **Önizleme ve çıktı** | Canlı A4 önizleme, yakınlaştırma, PDF indirme |
+| **Veri yönetimi** | Otomatik kayıt, JSON yedekleme, içe aktarma ve geri yükleme |
+| **Kariyol AI** | CV metni iyileştirme, analiz ve iş ilanıyla eşleştirme |
+| **Deneyim** | Türkçe ve İngilizce arayüz, farklı ekran boyutlarına uyum |
 
-## Gizlilik yaklaşımı
+## Ekran Görüntüleri
 
-- Kariyol hesabı gerekmez. CV kayıtları ve uygulama tercihleri Dexie aracılığıyla tarayıcının IndexedDB alanında tutulur; tema tercihi ayrıca `next-themes` tarafından tarayıcı `localStorage` alanına yazılır.
-- Kullanıcı, JSON yedeğiyle verilerini dışa aktarabilir veya uygulamaya geri yükleyebilir.
-- CV kayıtları tarayıcı verileri silinirse kaybolur; uygulama ayarlarından yerel verileri temizleme ve JSON yedeği alma/geri yükleme seçenekleri bulunur. Tarayıcı depolaması uygulama tarafından ayrıca şifrelenmez.
-- AI özellikleri isteğe bağlıdır. Arayüzde ilgili onay kutusu seçilmeden istek gönderilmez; bu teknik kontrol tek başına hukuki dayanak veya yurt dışı aktarım uygunluğu değerlendirmesi değildir. Seçilen CV içeriği Kariyol'un sunucu tarafındaki API rotalarından Google Gemini'ye iletilir; eşleştirme için eklenen iş ilanı metni/görseli de aktarılır. URL ile eşleştirmede sunucu ilan sayfasına istek yapar. Yapılandırılmış profil/iletişim alanları AI payload'larına eklenmez; ancak serbest metin kişisel bilgi içerebilir ve kullanıcı gönderimden önce incelemelidir.
-- AI isteklerini hız sınırlamak için sunucu isteğin IP adresini geçici olarak bellekte kullanır; bu, analitik profil oluşturma değildir. Uygulama çerezi, ürün analitiği, reklam izleyicisi veya üçüncü taraf tarayıcı izleme SDK'sı yapılandırılmamıştır.
-- Gemini API anahtarı yalnızca sunucu tarafında yapılandırılır; `NEXT_PUBLIC_` önekiyle istemciye açılmamalıdır.
-- AI kullanımı sırasında harici sağlayıcının veri işlemesi ve aktarım koşulları geçerlidir; hassas bilgileri göndermeden önce kullanıcılar içeriği gözden geçirmelidir. Tarayıcıda saklanan veriler aynı origin'deki uygulama kodu tarafından erişilebilir.
+| Ana sayfa (masaüstü) | Ana sayfa (mobil, 430 px) |
+| :---: | :---: |
+| ![Masaüstü ana sayfa](docs/screenshots/landing-desktop.png) | ![Mobil ana sayfa](docs/screenshots/landing-mobile.png) |
 
-Next.js CLI, geliştiriciler `dev` veya `build` komutlarını çalıştırırken anonim framework kullanım telemetrisi gönderebilir. Bu, Kariyol'un ziyaretçiler için uygulama içi analitiği değildir; geliştirici makinesinde `npx next telemetry disable` komutuyla kapatılabilir.
+| CV editörü (masaüstü) | CV editörü (mobil) |
+| :---: | :---: |
+| ![Masaüstü CV editörü](<img width="1851" height="276" alt="kariyol vercel app_cv_7a8b9e63-d8bb-4dfe-86ce-45723e92b2e8" src="https://github.com/user-attachments/assets/59111385-fb73-4e99-8d60-b40633453dcc" />
+ | ![Mobil CV editörü](<img width="1320" height="2868" alt="kariyol vercel app_cv_7a8b9e63-d8bb-4dfe-86ce-45723e92b2e8(iPhone 16 Pro Max)" src="https://github.com/user-attachments/assets/630a3c91-2c89-4e80-bc09-e905c60c1272" />
+ |
 
-Yerel geliştirme sunucusunda Next.js HMR istemcisi `__next_hmr_refresh_hash__` adlı framework geliştirme çerezini yazabilir; bu Kariyol ürün takibi değildir. Üretim ortamındaki çerezler bu kaynak incelemesinde doğrulanmamıştır.
+<details>
+<summary><strong>Diğer ekranlar</strong></summary>
 
-Sitedeki `/privacy` sayfası bildirilen veri sorumlusu adı ve iletişim e-postasını gösterir.
+| Kontrol paneli | CV oluşturma penceresi |
+| :---: | :---: |
+| ![Kontrol paneli](docs/screenshots/dashboard.png) | ![CV oluşturma penceresi](docs/screenshots/create-cv-dialog.png) |
 
-## Teknoloji yığını
+| Canlı A4 önizleme | Şablon galerisi |
+| :---: | :---: |
+| ![Canlı A4 önizleme](docs/screenshots/a4-live-preview.png) | ![Şablon galerisi](docs/screenshots/template-gallery.png) |
 
-| Teknoloji                 | Projedeki rolü                            |
-| ------------------------- | ----------------------------------------- |
-| Next.js 15, React 19      | App Router, sayfalar ve kullanıcı arayüzü |
-| TypeScript 5.8            | Tip güvenli uygulama kodu                 |
-| Tailwind CSS 3.4          | Arayüz stilleri ve responsive yerleşimler |
-| Dexie 4 / IndexedDB       | Tarayıcı içi CV ve ayar veritabanı        |
-| Zustand 5                 | İstemci tarafı uygulama durumu            |
-| Zod 3, React Hook Form 7  | Veri doğrulama ve formlar                 |
-| dnd-kit                   | Sürükle-bırak etkileşimleri               |
-| `@react-pdf/renderer`     | PDF dokümanları oluşturma                 |
-| `@google/genai`           | Sunucu tarafındaki Gemini AI entegrasyonu |
-| Vitest 3, Testing Library | Otomatik testler                          |
+| Kariyol AI | Ayarlar |
+| :---: | :---: |
+| ![Kariyol AI](docs/screenshots/kariyol-ai.png) | ![Ayarlar](docs/screenshots/settings.png) |
 
-## Mimari ve proje yapısı
+</details>
 
-Next.js App Router sayfaları `src/app` altında; ekran bileşenleri `src/components` içinde gruplanmıştır. CV verisi tarayıcıdaki IndexedDB üzerinden saklanır. AI entegrasyonu Next.js API rotalarından sunucu tarafına ayrılmıştır.
+## Gizlilik ve Veri İşleme
+
+### Yerel depolama
+
+- Kariyol hesabı gerekmez. CV kayıtları ve tercihler Dexie aracılığıyla IndexedDB'de tutulur; tema tercihi ayrıca `next-themes` tarafından `localStorage` alanına yazılır.
+- Veriler JSON olarak yedeklenebilir, geri yüklenebilir ve ayarlardan temizlenebilir.
+- Tarayıcı verileri silinirse CV kayıtları kaybolur. Uygulama, tarayıcı depolamasını ayrıca şifrelemez; veriler aynı origin'deki uygulama kodu tarafından erişilebilir.
+
+### Yapay zekâ özellikleri
+
+- Kullanımı isteğe bağlıdır; ilgili onay kutusu seçilmeden istek gönderilmez. Bu teknik kontrol tek başına hukuki dayanak veya yurt dışı aktarım uygunluğu değerlendirmesi değildir.
+- Seçilen CV içeriği, sunucu tarafındaki API rotaları üzerinden Google Gemini'ye iletilir. Eşleştirme için eklenen iş ilanı metni/görseli de aktarılır; URL ile eşleştirmede sunucu ilan sayfasına istek yapar.
+- Yapılandırılmış profil/iletişim alanları AI isteklerine eklenmez. Serbest metinler kişisel bilgi içerebileceğinden gönderim öncesinde gözden geçirilmelidir.
+- Harici sağlayıcının veri işleme ve aktarım koşulları geçerlidir.
+- Hız sınırlama için istek IP adresi geçici olarak sunucu belleğinde tutulur; analitik profil oluşturulmaz.
+
+### İzleme
+
+Uygulama çerezi, ürün analitiği, reklam izleyicisi veya üçüncü taraf izleme SDK'sı yapılandırılmamıştır. Veri sorumlusu adı ve iletişim e-postası uygulamadaki `/privacy` sayfasında yer alır.
+
+<details>
+<summary><strong>Geliştirme ortamına ilişkin notlar</strong></summary>
+
+- Next.js CLI, `dev` veya `build` sırasında anonim framework telemetrisi gönderebilir. Kapatmak için: `npx next telemetry disable`
+- Yerel sunucuda Next.js HMR istemcisi `__next_hmr_refresh_hash__` geliştirme çerezini yazabilir. Bu, ürün takibi değildir.
+- Üretim ortamındaki çerezler kaynak incelemesinde doğrulanmamıştır.
+
+</details>
+
+## Mimari
+
+```mermaid
+flowchart LR
+    U[Kullanıcı] --> UI[Next.js arayüzü]
+    UI <--> DB[(IndexedDB)]
+    UI --> PDF[PDF çıktısı]
+    UI -->|Onay sonrası| API[AI API rotaları]
+    API --> G[Google Gemini]
+    API -.->|URL ile eşleştirme| J[İş ilanı sayfası]
+```
+
+### Teknoloji yığını
+
+| Teknoloji | Projedeki rolü |
+| --- | --- |
+| Next.js 15, React 19 | App Router, sayfalar ve kullanıcı arayüzü |
+| TypeScript 5.8 | Tip güvenli uygulama kodu |
+| Tailwind CSS 3.4 | Arayüz stilleri ve responsive yerleşim |
+| Dexie 4 / IndexedDB | Tarayıcı içi veritabanı |
+| Zustand 5 | İstemci tarafı durum yönetimi |
+| Zod 3, React Hook Form 7 | Veri doğrulama ve formlar |
+| dnd-kit | Sürükle-bırak etkileşimleri |
+| `@react-pdf/renderer` | PDF üretimi |
+| `@google/genai` | Sunucu tarafı Gemini entegrasyonu |
+| Vitest 3, Testing Library | Otomatik testler |
+
+### Proje yapısı
 
 ```text
 src/
 ├── app/
 │   ├── api/ai/          # AI durum, analiz, eşleştirme ve yeniden yazma rotaları
 │   ├── cv/[id]/         # CV editörü
-│   ├── dashboard/       # CV dashboard'u
+│   ├── dashboard/       # Kontrol paneli
 │   ├── settings/        # Uygulama ayarları
-│   └── page.tsx         # Landing page
+│   └── page.tsx         # Ana sayfa
 ├── components/
 │   ├── backup/          # JSON yedekleme ve geri yükleme
-│   ├── cv-preview/      # CV önizleme ve şablon bileşenleri
-│   ├── dashboard/       # Dashboard, şablonlar ve oluşturma penceresi
+│   ├── cv-preview/      # Önizleme ve şablon bileşenleri
+│   ├── dashboard/       # Panel, şablonlar ve oluşturma penceresi
 │   ├── editor/          # CV editörü ve form bölümleri
 │   ├── layout/          # Uygulama kabuğu ve logo
 │   ├── pdf/             # PDF dokümanları ve indirme akışı
@@ -133,22 +147,20 @@ src/
 │   └── ui/              # Paylaşılan arayüz bileşenleri
 ├── lib/
 │   ├── ai/              # Gemini yapılandırması, servisler ve doğrulama
-│   ├── i18n/             # Arayüz ve CV metinleri
-│   ├── db.ts             # IndexedDB erişimi ve yedekleme işlemleri
-│   ├── schema.ts         # Zod şemaları ve uygulama veri tipleri
-│   └── templates.ts      # CV şablon metaverileri
-└── store/                # İstemci tarafı CV ve ayar store'ları
+│   ├── i18n/            # Arayüz ve CV metinleri
+│   ├── db.ts            # IndexedDB erişimi ve yedekleme
+│   ├── schema.ts        # Zod şemaları ve veri tipleri
+│   └── templates.ts     # Şablon metaverileri
+└── store/               # CV ve ayar store'ları
 ```
 
-## Başlarken
+## Kurulum
 
-### Gereksinimler
+**Gereksinimler**
 
-- Next.js 15 ile uyumlu Node.js sürümü (kurulu Next.js sürümü: `^18.18.0 || ^19.8.0 || >=20.0.0`)
+- Node.js `^18.18.0 || ^19.8.0 || >=20.0.0`
 - npm
-- Kariyol AI kullanımı için Google AI Studio'dan alınmış bir Gemini API anahtarı (isteğe bağlı)
-
-### Kurulum ve çalıştırma
+- Gemini API anahtarı (yalnızca AI özellikleri için, Google AI Studio'dan)
 
 ```bash
 git clone <repository-url>
@@ -157,21 +169,21 @@ npm ci
 npm run dev
 ```
 
-Uygulamayı [http://localhost:3000](http://localhost:3000) adresinde açın. Repository için doğrulanmış bir URL bu çalışma alanında bulunmadığından `git clone` satırındaki `<repository-url>` değerini kendi depo adresinizle değiştirin.
+Uygulama [http://localhost:3000](http://localhost:3000) adresinde açılır.
 
-### Production
+**Production**
 
 ```bash
 npm run build
 npm run start
 ```
 
-## Ortam değişkenleri
+## Yapılandırma
 
-`.env.example`, isteğe bağlı sunucu tarafı AI yapılandırmasını gösterir. AI özelliklerini kullanacaksanız dosyayı `.env.local` olarak kopyalayıp `GEMINI_API_KEY` değerini yerel ortamınızda ayarlayın. `NEXT_PUBLIC_SITE_URL` canonical URL, sitemap ve structured data için isteğe bağlı üretim origin'ini belirler; varsayılan değer `https://kariyol.vercel.app` şeklindedir. API anahtarını kaynak koda, README'ye veya `NEXT_PUBLIC_` değişkenlerine koymayın.
+AI özellikleri için `.env.example` dosyasını `.env.local` olarak kopyalayın. AI kullanmayacaksanız bu adım gerekli değildir.
 
 ```dotenv
-# Optional. Must be an HTTPS origin without a path.
+# İsteğe bağlı. Yol içermeyen bir HTTPS origin olmalıdır.
 NEXT_PUBLIC_SITE_URL=https://kariyol.vercel.app
 GEMINI_API_KEY=your_api_key_here
 GEMINI_MODEL=gemini-3.5-flash-lite
@@ -181,192 +193,93 @@ AI_RATE_LIMIT_MAX=20
 AI_RATE_LIMIT_WINDOW_MS=60000
 ```
 
-AI kullanmayacaksanız bu değişkenleri tanımlamanız gerekmez. Gerçek anahtarınızı `.env.example` dosyasına eklemeyin.
+`NEXT_PUBLIC_SITE_URL`; canonical URL, sitemap ve structured data için kullanılır.
 
-## Geliştirme ve kontroller
+> [!WARNING]
+> API anahtarını kaynak koda, README'ye, `.env.example` dosyasına veya `NEXT_PUBLIC_` önekli değişkenlere eklemeyin.
 
-Komutlar `package.json` içindeki mevcut script'lerle eşleşir:
+## Kalite Kontrolleri
 
-```bash
-npm run dev
-npm run lint
-npm run typecheck
-npm run test
-npm run build
-```
+| Komut | Açıklama |
+| --- | --- |
+| `npm run lint` | Kod standartları denetimi |
+| `npm run typecheck` | Tip denetimi |
+| `npm run test` | Testleri çalıştırır |
+| `npm run test:watch` | Testleri izleme modunda çalıştırır |
+| `npm run build` | Production derlemesi |
 
-Testleri izleme modunda çalıştırmak için `npm run test:watch` kullanın.
+## Katkıda Bulunma
 
-## Yol haritası
+1. Değişikliğin kapsamını bir issue veya tartışma üzerinden netleştirin.
+2. İlgili testleri, `npm run typecheck` ve `npm run lint` kontrollerini çalıştırın.
+3. Pull request'te kullanıcıya görünen davranışı ve doğruladığınız komutları açıklayın.
 
-Depoda doğrulanabilir, yayımlanmış bir yol haritası bulunmuyor. Bu README yeni geliştirmeleri tamamlanmış veya planlanmış gibi sunmaz.
+Gizli anahtar veya gerçek kullanıcı CV'si eklemeyin.
 
-## Katkıda bulunma
+## Lisans
 
-Katkı göndermeden önce değişikliğin kapsamını bir issue veya tartışma üzerinden netleştirin. Pull request'inizde kullanıcıya görünen davranışı ve doğruladığınız komutları açıklayın; kod değişiklikleri için ilgili testleri, `npm run typecheck` ve `npm run lint` kontrollerini çalıştırın. Gizli anahtar veya gerçek kullanıcı CV'si eklemeyin.
-
-## Lisans ve proje sahibi
-
-Çalışma alanında kök dizinde bir lisans dosyası veya doğrulanmış proje sahibi bilgisi bulunmuyor. Bu nedenle burada lisans ya da yazar atfı ilan edilmemiştir; kullanım ve dağıtım koşulları netleştirilmelidir.
+Bu depo için henüz bir lisans dosyası tanımlanmamıştır. Kullanım ve dağıtım koşulları netleştirilmeden lisans hakkı verildiği varsayılmamalıdır.
 
 ---
 
 <a id="english"></a>
 
-## English
+# English
 
-### Kariyol
+**A secure path through your career.** Kariyol is a privacy-focused CV builder that requires no account.
 
-**A secure path through your career.**
+## Overview
 
-Kariyol is a privacy-focused CV builder for creating, editing, previewing, and exporting CVs as PDFs. It works without an account and stores CVs and app preferences in the browser. The interface and CV document can use different languages.
+Kariyol brings CV creation, editing, live A4 preview, and PDF export into one web app. CVs and preferences are stored in your browser. The interface language (Turkish / English) is independent from the language of each CV.
 
-> **Live demo:** No verified public demo URL is configured for this repository. Follow [Getting started](#getting-started) to run it locally.
+## Key Features
 
-### Screenshots
+| Area | Capabilities |
+| --- | --- |
+| **CV management** | Create, edit, duplicate, rename |
+| **Templates** | ATS Classic, Modern Professional, Executive, Minimal, Creative, Academic, Compact, Corporate, Nordic, Timeline |
+| **Preview and export** | Live A4 preview, zoom, PDF download |
+| **Data management** | Autosave, JSON backup, import and restore |
+| **Kariyol AI** (optional) | Text rewriting, CV analysis, job-post matching |
+| **Experience** | Turkish and English interface, responsive layout |
 
-These screenshots are captured from the running application at `http://localhost:3000`.
+See the [screenshots](#ekran-görüntüleri) above.
 
-| Landing page — desktop | Landing page — mobile (430 px) |
-| ------------------------------------------------------------------------ | ---------------------------------------------------------------------- |
-| ![Kariyol landing page on desktop](docs/screenshots/landing-desktop.png) | ![Kariyol landing page on mobile](docs/screenshots/landing-mobile.png) |
+## Privacy and Data Handling
 
-| Dashboard                                            | Create CV dialog                                           |
-| ---------------------------------------------------- | ---------------------------------------------------------- |
-| ![Kariyol dashboard](docs/screenshots/dashboard.png) | ![Create CV dialog](docs/screenshots/create-cv-dialog.png) |
+- **Local storage:** CVs and preferences are kept in IndexedDB through Dexie; `next-themes` stores the theme in `localStorage`. Clearing browser data deletes them. The app adds no encryption to browser storage, which is accessible to application code on the same origin. Data can be exported, restored, or cleared.
+- **AI consent:** AI is optional and no request is sent until the relevant consent box is selected. This technical gate does not by itself establish a lawful basis or international-transfer compliance.
+- **AI data flow:** Selected CV content goes through server-side API routes to Google Gemini. Job matching may also send the supplied job text or image, or the server may fetch a supplied job URL. The provider's processing and transfer terms apply.
+- **Personal information:** Structured profile and contact fields are omitted from AI payloads, but free text may contain personal information. Review it before sending.
+- **Rate limiting:** The request IP address is held temporarily in server memory. It is not used for analytics profiling.
+- **Tracking:** No product cookies, product analytics, advertising trackers, or third-party tracking SDKs are configured. The `/privacy` page shows the reported controller name and contact email.
+- **Development only:** Next.js CLI may collect anonymous telemetry (`npx next telemetry disable` turns it off), and the HMR client may set a `__next_hmr_refresh_hash__` cookie. Production cookie behavior was not verified in the source audit.
 
-| CV editor — desktop                                             | CV editor — mobile                                            |
-| --------------------------------------------------------------- | ------------------------------------------------------------- |
-| ![CV editor on desktop](docs/screenshots/cv-editor-desktop.png) | ![CV editor on mobile](docs/screenshots/cv-editor-mobile.png) |
+## Technology
 
-| Live A4 preview                                          | Template gallery                                              |
-| -------------------------------------------------------- | ------------------------------------------------------------- |
-| ![Live A4 preview](docs/screenshots/a4-live-preview.png) | ![CV template gallery](docs/screenshots/template-gallery.png) |
+Next.js 15 (App Router) · React 19 · TypeScript 5.8 · Tailwind CSS 3.4 · Dexie 4 · Zustand 5 · Zod 3 · React Hook Form 7 · dnd-kit · `@react-pdf/renderer` · `@google/genai` · Vitest 3 · Testing Library
 
-| Kariyol AI                                             | Settings                                           |
-| ------------------------------------------------------ | -------------------------------------------------- |
-| ![Kariyol AI section](docs/screenshots/kariyol-ai.png) | ![Kariyol settings](docs/screenshots/settings.png) |
+Pages and API routes live in `src/app`, UI in `src/components`, database, schemas, i18n and AI services in `src/lib`, and client state in `src/store`. See the [architecture diagram](#mimari).
 
-### About Kariyol
+## Getting Started
 
-Kariyol brings CV creation, editing, template previews, and PDF export into one web app. No account is required. CVs and preferences are stored in the browser, and the interface language is independent from the language of each CV.
-
-### Features
-
-- Create, edit, duplicate, rename, and manage CVs
-- Ten templates: ATS Classic, Modern Professional, Executive, Minimal, Creative, Academic, Compact, Corporate, Nordic, and Timeline
-- Live A4 preview with zoom controls
-- PDF export
-- Turkish and English interface, with a separate CV language setting
-- Local browser storage with automatic saves
-- JSON backup, import, and restore
-- Optional Kariyol AI for rewriting CV text, analysis, and job-post matching
-- Responsive web interface
-
-### Privacy first
-
-Kariyol does not require an account. CV records and app preferences are stored in browser IndexedDB through Dexie; `next-themes` also stores the theme preference in browser `localStorage`. Clearing browser data deletes local CVs and settings, and the app does not add application-level encryption to browser storage. Users can export or restore their data as JSON.
-
-AI is optional. The UI blocks requests until the user selects the relevant consent checkbox; this technical gate is not itself a determination of the lawful basis or international-transfer compliance. Selected CV content is sent through the app's server-side API routes to Google Gemini; job-matching requests may also include the supplied job text/image, or the server may fetch a supplied job URL. Structured profile/contact fields are omitted from AI payloads, but free text may contain personal information and should be reviewed before sending. AI rate limiting temporarily uses the request IP address in server memory. No Kariyol product cookies, product analytics, advertising trackers, or third-party browser tracking SDKs are configured. The Gemini key is configured server-side and must never be exposed through a `NEXT_PUBLIC_` variable. Users should review the content they choose to send and the provider's current processing terms.
-
-Next.js CLI may collect anonymous framework telemetry when developers run `dev` or `build`; this is separate from the Kariyol application and its visitors. Developers can opt out with `npx next telemetry disable`.
-
-In the local development server, Next.js's HMR client may set a framework-only `__next_hmr_refresh_hash__` cookie; it is not Kariyol product tracking. Production cookie behavior was not verified in this source audit.
-
-The site's `/privacy` page shows the reported controller name and contact email.
-
-### Tech stack
-
-| Technology                   | Role                           |
-| ---------------------------- | ------------------------------ |
-| Next.js 15 and React 19      | App Router, pages, and UI      |
-| TypeScript 5.8               | Typed application code         |
-| Tailwind CSS 3.4             | Styling and responsive layouts |
-| Dexie 4 / IndexedDB          | Local CV and settings database |
-| Zustand 5                    | Client-side state              |
-| Zod 3 and React Hook Form 7  | Validation and forms           |
-| dnd-kit                      | Drag-and-drop interactions     |
-| `@react-pdf/renderer`        | PDF document generation        |
-| `@google/genai`              | Server-side Gemini integration |
-| Vitest 3 and Testing Library | Automated tests                |
-
-### Architecture and project structure
-
-Next.js App Router pages live in `src/app`; UI is grouped under `src/components`. CV data is stored locally in IndexedDB. AI integrations are handled server-side through Next.js API routes.
-
-```text
-src/
-├── app/                 # Landing page, dashboard, editor, settings, AI API routes
-├── components/          # Layout, editor, dashboard, templates, PDF, and UI
-├── lib/                 # Database, schemas, i18n, templates, and AI services
-└── store/               # Client-side CV and settings stores
-```
-
-### Getting started
-
-#### Requirements
-
-- A Node.js version supported by Next.js 15 (the installed Next.js version requires `^18.18.0 || ^19.8.0 || >=20.0.0`)
-- npm
-- A Gemini API key from Google AI Studio if you want to use Kariyol AI (optional)
-
-#### Install and run
+Requires Node.js `^18.18.0 || ^19.8.0 || >=20.0.0` and npm. A Gemini API key from Google AI Studio is needed only for AI features.
 
 ```bash
 git clone <repository-url>
 cd kariyol
 npm ci
-npm run dev
+npm run dev        # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000). Replace `<repository-url>` with the actual repository URL; a verified remote URL is not available in this workspace.
+For production, run `npm run build` and then `npm run start`.
 
-#### Production
+To enable AI, copy `.env.example` to `.env.local` and set `GEMINI_API_KEY`; see the [variable list](#yapılandırma). Never commit a real key or expose it through a `NEXT_PUBLIC_` variable.
 
-```bash
-npm run build
-npm run start
-```
+## Contributing
 
-### Environment variables
+Agree on the scope in an issue or discussion first. Run the relevant tests, `npm run typecheck`, and `npm run lint`, then describe user-visible changes and your checks in the pull request. Never include credentials or real user CV data.
 
-`.env.example` documents the optional server-side AI settings. To enable AI, copy it to `.env.local` and set `GEMINI_API_KEY` locally. `NEXT_PUBLIC_SITE_URL` optionally sets the canonical origin used by metadata, the sitemap, and structured data; the default is `https://kariyol.vercel.app`. Never commit a real key or expose it through a `NEXT_PUBLIC_` variable.
+## License
 
-```dotenv
-# Optional. Must be an HTTPS origin without a path.
-NEXT_PUBLIC_SITE_URL=https://kariyol.vercel.app
-GEMINI_API_KEY=your_api_key_here
-GEMINI_MODEL=gemini-3.5-flash-lite
-GEMINI_COMPLEX_MODEL=gemini-2.5-flash
-AI_TIMEOUT_MS=45000
-AI_RATE_LIMIT_MAX=20
-AI_RATE_LIMIT_WINDOW_MS=60000
-```
-
-The app can be used without these variables if you do not need AI features.
-
-### Development and checks
-
-These commands are defined in `package.json`:
-
-```bash
-npm run dev
-npm run lint
-npm run typecheck
-npm run test
-npm run build
-```
-
-Use `npm run test:watch` to run tests in watch mode.
-
-### Roadmap
-
-No verifiable, published roadmap was found in the repository. This README does not present unconfirmed future work as planned.
-
-### Contributing
-
-Please clarify the scope of a proposed change in an issue or discussion before submitting a pull request. Describe user-visible changes and the checks you ran. For code changes, run the relevant tests, `npm run typecheck`, and `npm run lint`. Do not include credentials or real user CV data.
-
-### License and author
-
-No root-level license file or verified project-owner details were found in the workspace. No license or author attribution is claimed here; please clarify the applicable usage and distribution terms before relying on them.
+No license file has been defined for this repository yet. Please do not assume any usage or distribution rights until the terms are clarified.
