@@ -47,11 +47,17 @@ Kariyol; CV oluşturma, düzenleme, canlı A4 önizleme ve PDF dışa aktarma ad
 | :---: | :---: |
 | ![Masaüstü ana sayfa](docs/screenshots/landing-desktop.png) | ![Mobil ana sayfa](docs/screenshots/landing-mobile.png) |
 
-| CV editörü (masaüstü) | CV editörü (mobil) |
-| :---: | :---: |
-| ![Masaüstü CV editörü](<img width="1851" height="276" alt="kariyol vercel app_cv_7a8b9e63-d8bb-4dfe-86ce-45723e92b2e8" src="https://github.com/user-attachments/assets/59111385-fb73-4e99-8d60-b40633453dcc" />
- | ![Mobil CV editörü](<img width="1320" height="2868" alt="kariyol vercel app_cv_7a8b9e63-d8bb-4dfe-86ce-45723e92b2e8(iPhone 16 Pro Max)" src="https://github.com/user-attachments/assets/630a3c91-2c89-4e80-bc09-e905c60c1272" />
- |
+### CV editörü (masaüstü)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/59111385-fb73-4e99-8d60-b40633453dcc" alt="Masaüstü CV editörü" width="100%" />
+</p>
+
+### CV editörü (mobil)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/630a3c91-2c89-4e80-bc09-e905c60c1272" alt="Mobil CV editörü" width="300" />
+</p>
 
 <details>
 <summary><strong>Diğer ekranlar</strong></summary>
@@ -163,8 +169,8 @@ src/
 - Gemini API anahtarı (yalnızca AI özellikleri için, Google AI Studio'dan)
 
 ```bash
-git clone <repository-url>
-cd kariyol
+git clone https://github.com/azizcayirogluu/cvOlusturma.git
+cd cvOlusturma
 npm ci
 npm run dev
 ```
@@ -266,8 +272,8 @@ Pages and API routes live in `src/app`, UI in `src/components`, database, schema
 Requires Node.js `^18.18.0 || ^19.8.0 || >=20.0.0` and npm. A Gemini API key from Google AI Studio is needed only for AI features.
 
 ```bash
-git clone <repository-url>
-cd kariyol
+git clone https://github.com/azizcayirogluu/cvOlusturma.git
+cd cvOlusturma
 npm ci
 npm run dev        # http://localhost:3000
 ```
