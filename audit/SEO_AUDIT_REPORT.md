@@ -30,7 +30,8 @@
 - Added `noindex` metadata and a disallow-all robots response for Vercel Preview
   deployments.
 - Added a branded 1200×630 PNG social image at `public/og-image.png`, with an
-  editable SVG source at `public/og-image.svg`.
+  editable SVG source at `public/og-image.svg`. Key text and the resume preview
+  are centered in a square-safe region for social apps that crop thumbnails.
 - Added Organization, WebSite, and SoftwareApplication JSON-LD on the home page.
   No ratings, review counts, or user counts are asserted.
 - Updated the landing H1 to state the actual CV creation purpose clearly.
