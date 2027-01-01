@@ -123,7 +123,7 @@ Final validation:
 - Generated HTML confirmed unique public page titles/canonicals, noindex on
   dashboard/settings/CV editor, home-page JSON-LD, and page-specific
   Twitter/Open Graph tags. The home page emits `og:locale=tr_TR`,
-  `og:image=https://kariyol.vercel.app/og-image.png`, image width/height
+  `og:image=https://kariyol.vercel.app/og-image.png?v=2`, image width/height
   `1200×630`, and `twitter:card=summary_large_image`.
 - `public/og-image.png` is a valid 1200×630 PNG; the production build serves it
   as `image/png`.
