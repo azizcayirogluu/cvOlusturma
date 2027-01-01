@@ -1,0 +1,281 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Local bundled Turkish-capable fonts (zero external network requests) */
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/Inter_400Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/Inter_400Regular_Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/Inter_500Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/Inter_600SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/Inter_700Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lora";
+  src: url("/fonts/Lora_400Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lora";
+  src: url("/fonts/Lora_400Regular_Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lora";
+  src: url("/fonts/Lora_600SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lora";
+  src: url("/fonts/Lora_700Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/fonts/PlusJakartaSans_500Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/fonts/PlusJakartaSans_600SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/fonts/PlusJakartaSans_700Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    /* Kariyol: quiet ice, editorial navy, restrained teal */
+    --background: 210 33% 97%;
+    --foreground: 214 27% 21%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 214 27% 21%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 214 27% 21%;
+
+    /* Primary: Deep Corporate Navy */
+    --primary: 211 59% 17%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary: Soft Sky Tint */
+    --secondary: 156 43% 94%;
+    --secondary-foreground: 211 48% 22%;
+
+    --muted: 210 27% 94%;
+    --muted-foreground: 213 16% 52%;
+
+    /* Accent hover surface */
+    --accent: 156 30% 92%;
+    --accent-foreground: 211 48% 22%;
+
+    /* Brand Teal highlight */
+    --brand-teal: 164 54% 46%;
+    --brand-teal-soft: 156 43% 94%;
+    --brand-blue: 211 59% 17%;
+    --brand-blue-soft: 210 33% 94%;
+
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 0% 98%;
+
+    --success: 158 64% 32%;
+    --success-foreground: 0 0% 98%;
+
+    --border: 210 26% 92%;
+    --input: 210 21% 86%;
+    --ring: 164 54% 40%;
+
+    --radius: 0.625rem;
+  }
+
+  .dark {
+    /* Kariyol dark surfaces use separate contrast values */
+    --background: 216 32% 8%;
+    --foreground: 210 24% 94%;
+
+    --card: 215 27% 11%;
+    --card-foreground: 210 24% 94%;
+
+    --popover: 215 27% 12%;
+    --popover-foreground: 210 24% 94%;
+
+    --primary: 210 36% 75%;
+    --primary-foreground: 216 32% 8%;
+
+    --secondary: 163 29% 17%;
+    --secondary-foreground: 158 42% 88%;
+
+    --muted: 216 22% 16%;
+    --muted-foreground: 213 16% 68%;
+
+    --accent: 163 24% 19%;
+    --accent-foreground: 210 24% 94%;
+
+    --brand-teal: 164 48% 58%;
+    --brand-teal-soft: 163 29% 17%;
+    --brand-blue: 210 36% 75%;
+    --brand-blue-soft: 215 23% 18%;
+
+    --destructive: 0 68% 58%;
+    --destructive-foreground: 0 0% 98%;
+
+    --success: 158 58% 48%;
+    --success-foreground: 222 35% 8%;
+
+    --border: 215 19% 22%;
+    --input: 215 18% 25%;
+    --ring: 164 48% 58%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    overflow-x: hidden;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  ::selection {
+    background-color: hsl(var(--brand-teal) / 0.22);
+    color: hsl(var(--foreground));
+  }
+}
+
+@layer utilities {
+  .cvora-card {
+    @apply rounded-xl border border-border bg-card shadow-[0_1px_2px_rgba(15,41,66,0.04),0_2px_8px_rgba(15,41,66,0.03)];
+  }
+  .dark .cvora-card {
+    @apply shadow-[0_1px_2px_rgba(0,0,0,0.35)];
+  }
+  .cvora-hero-surface {
+    background: hsl(var(--background));
+  }
+  .cvora-teal-text {
+    color: hsl(var(--brand-teal));
+  }
+  .cvora-teal-bg-soft {
+    background-color: hsl(var(--brand-teal-soft));
+  }
+  .cvora-blue-text {
+    color: hsl(var(--brand-blue));
+  }
+  .cvora-blue-bg-soft {
+    background-color: hsl(var(--brand-blue-soft));
+  }
+}
+
+/* Subtle refined scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.45);
+}
+
+/* Studio drafting canvas for live preview stage */
+.cv-stage-bg {
+  background-color: hsl(214 30% 93.5%);
+  background-image: radial-gradient(hsl(214 25% 82%) 0.9px, transparent 0.9px);
+  background-size: 20px 20px;
+}
+.dark .cv-stage-bg {
+  background-color: hsl(222 30% 5%);
+  background-image: radial-gradient(hsl(220 22% 16%) 0.9px, transparent 0.9px);
+  background-size: 20px 20px;
+}
+
+/* A4 paper surface in live preview (always crisp white like PDF) */
+.cv-a4-page {
+  width: 794px;
+  min-height: 1123px;
+  background-color: #ffffff;
+  color: #18181b;
+  box-shadow:
+    0 0 0 1px rgba(15, 41, 66, 0.08),
+    0 4px 12px rgba(15, 41, 66, 0.06),
+    0 18px 42px rgba(15, 41, 66, 0.09);
+  position: relative;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+.dark .cv-a4-page {
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.08),
+    0 8px 24px rgba(0, 0, 0, 0.45),
+    0 24px 48px rgba(0, 0, 0, 0.55);
+}
