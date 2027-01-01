@@ -101,9 +101,7 @@ rechecked if a custom domain is introduced.
   fetch or added dependency.
 - Landing page source inspection found the main preview is composed of UI elements;
   no `<img>`/`next/image` content image was found in the landing component.
-- Production response headers were checked before the source changes; the page
-  returned HTTP 200 from Vercel with existing security headers. This does not
-  validate the new code until a deployment containing these changes is live.
+- No LCP, INP, CLS, FCP, or TTFB values were inferred from HTTP status/headers.
 
 ## 9. Validation run
 
@@ -123,6 +121,13 @@ Final validation:
 - Generated HTML confirmed unique public page titles/canonicals, noindex on
   dashboard/settings/CV editor, home-page JSON-LD, and Twitter/Open Graph tags.
   The generated social image was a valid 1200×630 PNG.
+- GitHub commit `05fa6fd` received a successful Vercel status. After deployment,
+  live checks on `https://kariyol.vercel.app` confirmed HTTP 200 for `/`,
+  `/privacy`, `/dashboard`, `/settings`, `/cv/example`, `/robots.txt`,
+  `/sitemap.xml`, and `/opengraph-image`; an unknown path returned HTTP 404.
+  The deployed robots and sitemap content matched the intended rules, the
+  personal routes had `noindex, nofollow`, and the landing HTML contained the
+  canonical, JSON-LD, and updated H1.
 - CV create/edit persistence, JSON backup, PDF generation, and AI flows retain
   their existing test coverage; no product behavior was changed in those areas.
 
