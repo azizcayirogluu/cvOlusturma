@@ -92,8 +92,8 @@ export function PrivacyNotice() {
           </h2>
           <p className="text-sm leading-7 text-muted-foreground">
             {isTr
-              ? "İncelenen Kariyol ürün kodunda analitik, reklam izleyicisi veya uygulama çerezi bulunmadı. Yerel geliştirme sunucusunda Next.js HMR istemcisi __next_hmr_refresh_hash__ adlı geliştirme çerezi yazabilir; bu ürün takibi değildir."
-              : "The Kariyol product code reviewed does not configure analytics, advertising trackers, or application cookies. In local development, the Next.js HMR client may set a __next_hmr_refresh_hash__ development cookie; it is not product tracking."}
+              ? "Kariyol, ziyaretçi ve sayfa görüntüleme ölçümü için Vercel Analytics kullanır. Bu ölçüm, tarayıcıda yerel saklanan CV verilerinden ayrıdır. Vercel'in veri işleme ve saklama koşulları ile üretimdeki çerez davranışı güncel sağlayıcı belgeleri ve dağıtım ayarlarından ayrıca doğrulanmalıdır."
+              : "Kariyol uses Vercel Analytics to measure visitors and page views. This measurement is separate from CV data stored locally in the browser. Vercel's data processing and retention terms, as well as production cookie behavior, must be verified against current provider documentation and deployment settings."}
           </p>
         </section>
 

@@ -90,11 +90,11 @@ Kariyol; CV oluşturma, düzenleme, canlı A4 önizleme ve PDF dışa aktarma ad
 - Seçilen CV içeriği, sunucu tarafındaki API rotaları üzerinden Google Gemini'ye iletilir. Eşleştirme için eklenen iş ilanı metni/görseli de aktarılır; URL ile eşleştirmede sunucu ilan sayfasına istek yapar.
 - Yapılandırılmış profil/iletişim alanları AI isteklerine eklenmez. Serbest metinler kişisel bilgi içerebileceğinden gönderim öncesinde gözden geçirilmelidir.
 - Harici sağlayıcının veri işleme ve aktarım koşulları geçerlidir.
-- Hız sınırlama için istek IP adresi geçici olarak sunucu belleğinde tutulur; analitik profil oluşturulmaz.
+- Hız sınırlama için istek IP adresi geçici olarak sunucu belleğinde tutulur. Site ziyaretleri ve sayfa görüntülemeleri Vercel Analytics ile ölçülür.
 
 ### İzleme
 
-Uygulama çerezi, ürün analitiği, reklam izleyicisi veya üçüncü taraf izleme SDK'sı yapılandırılmamıştır. Veri sorumlusu adı ve iletişim e-postası uygulamadaki `/privacy` sayfasında yer alır.
+Ziyaretçi ve sayfa görüntüleme ölçümü için Vercel Analytics kullanılır; reklam izleyicisi yapılandırılmamıştır. Vercel'in veri işleme/saklama koşulları ve üretimdeki çerez davranışı güncel sağlayıcı belgeleri ile dağıtım ayarlarından doğrulanmalıdır. Veri sorumlusu adı ve iletişim e-postası uygulamadaki `/privacy` sayfasında yer alır.
 
 <details>
 <summary><strong>Geliştirme ortamına ilişkin notlar</strong></summary>
@@ -257,9 +257,9 @@ See the [screenshots](#ekran-görüntüleri) above.
 - **AI consent:** AI is optional and no request is sent until the relevant consent box is selected. This technical gate does not by itself establish a lawful basis or international-transfer compliance.
 - **AI data flow:** Selected CV content goes through server-side API routes to Google Gemini. Job matching may also send the supplied job text or image, or the server may fetch a supplied job URL. The provider's processing and transfer terms apply.
 - **Personal information:** Structured profile and contact fields are omitted from AI payloads, but free text may contain personal information. Review it before sending.
-- **Rate limiting:** The request IP address is held temporarily in server memory. It is not used for analytics profiling.
-- **Tracking:** No product cookies, product analytics, advertising trackers, or third-party tracking SDKs are configured. The `/privacy` page shows the reported controller name and contact email.
-- **Development only:** Next.js CLI may collect anonymous telemetry (`npx next telemetry disable` turns it off), and the HMR client may set a `__next_hmr_refresh_hash__` cookie. Production cookie behavior was not verified in the source audit.
+- **Rate limiting:** The request IP address is held temporarily in server memory. Site visits and page views are measured with Vercel Analytics.
+- **Analytics:** Vercel Analytics is used to measure visitors and page views. Its data processing and retention terms, and production cookie behavior, must be verified against current provider documentation and deployment settings. No advertising trackers are configured.
+- **Development only:** Next.js CLI may collect anonymous telemetry (`npx next telemetry disable` turns it off), and the HMR client may set a `__next_hmr_refresh_hash__` cookie. The `/privacy` page shows the reported controller name and contact email.
 
 ## Technology
 

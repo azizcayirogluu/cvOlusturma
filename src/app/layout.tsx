@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { AppProvider } from "@/components/providers/app-provider";
 import { isPreviewDeployment, siteUrl } from "@/lib/site";
 import "./globals.css";
@@ -41,6 +42,7 @@ export default function RootLayout({
     <html lang="tr" suppressHydrationWarning>
       <body className="min-h-screen bg-background text-foreground antialiased">
         <AppProvider>{children}</AppProvider>
+        <Analytics />
       </body>
     </html>
   );

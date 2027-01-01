@@ -16,6 +16,7 @@ Hizmetin kullanıcı tarafından nasıl kullanıldığına bağlı olarak aşağ
 - **Görsel ve serbest metin:** CV fotoğrafı veri adresi, açıklamalar, iş ilanı metni ve kullanıcı tarafından girilen diğer içerikler.
 - **Kullanıcı tercihleri:** Arayüz dili, CV dili ve tema seçimi.
 - **İşlem güvenliği bilgisi:** AI uç noktalarında hız sınırlaması amacıyla geçici kullanılan IP adresi ve istek zamanları.
+- **Site kullanım ölçümleri:** Ziyaretçi ve sayfa görüntüleme ölçümü için Vercel Analytics kullanılır; sağlayıcının işlediği veri alanları ve saklama koşulları doğrulanmalıdır.
 
 Kullanıcı CV serbest metinlerine özel nitelikli kişisel veri ekleyebilir; uygulama bu tür bilgileri otomatik olarak tespit edip ayıklamayı garanti etmez. Kullanıcı, gerekli olmayan hassas bilgileri eklememelidir.
 
@@ -28,6 +29,7 @@ Veriler, kullanıcı tarafından web uygulamasına girilerek veya JSON yedeği i
 3. Kullanıcı ayrıca AI işlevini başlatırsa, seçilen CV metinlerini yeniden yazma, analiz etme veya iş ilanıyla karşılaştırma.
 4. Kullanıcı URL ile iş eşleştirmesi başlatırsa, ilgili ilan sayfasından metin almaya çalışma.
 5. AI uç noktalarındaki kötüye kullanımı sınırlamak için istek sayısını geçici olarak kontrol etme.
+6. Site ziyaretlerini ve sayfa görüntülemelerini ölçme.
 
 İşletmeci, her amaç için geçerli hukuki işleme şartını ve amaçların gerçekten işletmeci tarafından yürütülüp yürütülmediğini ayrı ayrı belirlemelidir: `[[AMAÇ / KANUNİ ŞART EŞLEŞMESİ — HUKUKÇU TAMAMLAYACAK]]`. Bu taslak herhangi bir hukuki şartı varsaymaz.
 
@@ -42,6 +44,7 @@ AI isteğinde seçilen CV içeriği ve ilgili iş ilanı verisi önce Kariyol su
 Muhtemel alıcı grupları:
 
 - Google Gemini API sağlayıcısı (`[[SÖZLEŞME YAPAN GOOGLE TÜZEL KİŞİSİ, API ÜRÜNÜ VE İŞLEME ŞARTLARI DOĞRULANACAK]]`), yalnızca kullanıcı AI isteği gönderdiğinde.
+- Vercel Analytics sağlayıcısı (`[[SÖZLEŞME YAPAN VERİ SORUMLUSU/SAĞLAYICI, İŞLEME ŞARTLARI VE ÜLKE DOĞRULANACAK]]`), site ziyaret ve sayfa görüntüleme ölçümleri için.
 - `[[BARINDIRMA, AĞ, GÜVENLİK, E-POSTA VE DİĞER SAĞLAYICILAR; ROLLER VE SÖZLEŞMELER DOĞRULANACAK]]`.
 - Kullanıcı iş ilanı URL'si sağladığında ilgili hedef web sitesi.
 
@@ -56,6 +59,7 @@ Tarayıcıdaki CV ve tercihler, kullanıcı silene veya tarayıcı depolaması t
 | IndexedDB CV ve ayarları | Kullanıcı veya tarayıcı tarafından silinene kadar; tarayıcı daha erken silebilir. |
 | İndirilen JSON yedeği/PDF | Kullanıcının cihazında; kullanıcı yönetir. |
 | AI uç noktası hız sınırlama IP/zaman kayıtları | Uygulama sürecinin belleğinde, yapılandırılmış istek penceresi ve temizlik döngüsü ile sınırlı. |
+| Vercel Analytics ölçüm verileri | Sağlayıcı ve proje ayarlarından doğrulanacak. |
 | Firebase barındırma/ağ günlükleri ve Google API kayıtları | Firebase/Google proje, sözleşme ve saklama ayarlarına göre tamamlanacak. |
 
 Bu süreler, işletmecinin hukuki saklama yükümlülükleri doğrulanarak güncellenmelidir.

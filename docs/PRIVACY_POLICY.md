@@ -30,6 +30,7 @@ Tarayıcı depolaması uygulama tarafından ayrıca şifrelenmez. Cihazı veya t
 | AI isteği içeriği                                                                                                         | Kullanıcı AI özelliğini seçip ilgili onay kontrolünü işaretleyerek gönderdiğinde, seçilen CV bölümleri ve ilgili iş ilanı içeriği Kariyol sunucu API'sinden Google Gemini hizmetine iletilir. Serbest metin kişisel bilgi içerebilir. Yapılandırılmış profil/iletişim alanları mevcut AI yüklerine eklenmez. |
 | İş ilanı bağlantısı veya ekran görüntüsü                                                                                  | İş eşleştirme isteğinde kullanıcı sağlarsa işlenir. Bağlantı için Kariyol sunucusu hedef sayfaya istek yapar; PNG, JPEG veya WebP ekran görüntüsü AI isteğiyle iletilebilir.                                                                                                                                 |
 | İstek IP adresi                                                                                                           | AI uç noktalarındaki geçici, işlem belleğinde çalışan hız sınırlaması için `x-forwarded-for` veya `x-real-ip` başlığından okunur. Sunucu tarafındaki proxy yapılandırması bu başlıkların güvenilirliğini etkiler.                                                                                            |
+| Site kullanım ölçümleri                                                                                                    | Ziyaretçi ve sayfa görüntüleme ölçümü için Vercel Analytics kullanılır. Sağlayıcının işlediği kesin veri alanları, saklama süresi ve işleme konumu güncel sağlayıcı belgeleri ile proje ayarlarından doğrulanmalıdır.                                                                                     |
 
 Bu tablo, gerçek işletmeci tarafından doğrulanacak amaçları ve hukuki işleme şartlarını tek başına belirlemez. Her amaç için uygulanabilir hukuki şart `[[HUKUKÇU TARAFINDAN BELİRLENECEK]]` olarak değerlendirilmelidir.
 
@@ -38,6 +39,8 @@ Bu tablo, gerçek işletmeci tarafından doğrulanacak amaçları ve hukuki işl
 CV düzenleme, saklama, PDF oluşturma ve yedekleme AI kullanmadan çalışır. AI isteği, kullanıcı arayüzündeki ilgili kontrol seçilmeden gönderilmez; sunucu tarafı doğrulama da `consent: true` bekler. Bu kontrol teknik bir gönderim kapısıdır. Tek başına geçerli bir açık rıza, yurt dışı aktarım mekanizması veya başka bir hukuki dayanak bulunduğu sonucunu doğurmaz.
 
 AI isteği Kariyol'un sunucu tarafı API'sinden Google Gemini'ye gider. Google'ın ilgili API ürünü için güncel veri işleme şartları, saklama/eğitim koşulları, işleme yerleri ve alt işleyenleri yayımdan önce kontrol edilmelidir. Sunucu barındırma için Firebase kullanılacaktır; gerçek Firebase proje ayarları, bölgeler, loglar, CDN/WAF davranışı, saklama süreleri ve Google işleme şartları ayrı doğrulanmalıdır.
+
+Site ziyaretçi ve sayfa görüntüleme ölçümü için Vercel Analytics kullanır. Sağlayıcının veri işleme şartları ayrıca doğrulanmalıdır.
 
 Kullanıcı bir iş ilanı URL'si gönderdiğinde, sunucu o URL'ye istek yapabilir. Bu isteğin hedef web sitesi, kendi sunucu günlükleri ve gizlilik uygulamaları bakımından bağımsız bir alıcıdır.
 
@@ -59,7 +62,7 @@ Detaylar: [Veri Saklama Politikası](./DATA_RETENTION_POLICY.md).
 
 ## 7. Çerezler ve benzeri teknolojiler
 
-İncelenen ürün kodunda uygulama tarafından çerez ayarlama, analitik, reklam izleyicisi, üçüncü taraf tarayıcı izleme SDK'sı, Service Worker veya Cache Storage kullanımı tespit edilmemiştir. Uygulama CV ve tercihleri için IndexedDB, tema tercihi için `localStorage` kullanır; bunlar HTTP çerezi değildir. Yerel geliştirme sırasında Next.js HMR istemcisinin `__next_hmr_refresh_hash__` adlı bir geliştirme çerezi yazdığı gözlenmiştir; bu ürün izleme çerezi değildir. Üretim çalışma zamanı ve dağıtım altyapısının çerezleri ayrıca doğrulanmalıdır. Yerel saklamanın hukuki değerlendirmesi çerezlerden ayrı yapılmalıdır.
+Site ziyaretçi ve sayfa görüntüleme ölçümü için Vercel Analytics kullanır. Sağlayıcının işlediği kesin veri alanları, saklama süresi, işleme konumu ve üretimde çerez veya benzeri teknolojilerin kullanımı güncel Vercel belgeleri ve proje ayarlarından doğrulanmalıdır. Uygulama CV ve tercihleri için IndexedDB, tema tercihi için `localStorage` kullanır; bunlar HTTP çerezi değildir. Yerel geliştirme sırasında Next.js HMR istemcisinin `__next_hmr_refresh_hash__` adlı bir geliştirme çerezi yazdığı gözlenmiştir. Yerel saklamanın hukuki değerlendirmesi çerezlerden ayrı yapılmalıdır.
 
 Dağıtım katmanının ekleyebileceği çerez veya izleme teknolojileri kod deposundan doğrulanamaz. Bu nedenle mevcut inceleme tek başına çerez bildirimi gerekip gerekmediği hakkında hukuki sonuç değildir. Yeni bir çerez/izleme kategorisi eklenirse politika ve izin akışı yeniden değerlendirilmelidir.
 
