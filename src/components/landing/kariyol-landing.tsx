@@ -50,7 +50,7 @@ const content = {
     },
     hero: {
       eyebrow: "Kariyeriniz için sade ve güvenli bir başlangıç",
-      title: "Kariyerinizi,\doğru şekilde anlatın..",
+      title: "Ücretsiz CV'nizi kolayca hazırlayın.",
       desc: "Deneyiminizi net anlatan, profesyonel görünen CV’nizi kendi cihazınızda hazırlayın. 10 modern A4 şablon, canlı önizleme ve isteğe bağlı Kariyol AI desteğiyle kontrol hep sizde.",
       create: "Ücretsiz CV oluştur",
       explore: "Şablonları keşfet",
@@ -270,7 +270,7 @@ const content = {
     },
     hero: {
       eyebrow: "A clear, private start for your career",
-      title: "Tell your career story\nthe right way.",
+      title: "Create a professional CV for free.",
       desc: "Build a professional CV that tells your story clearly, right on your device. 10 modern A4 templates, live preview, and optional Kariyol AI assistance — always under your control.",
       create: "Create a free CV",
       explore: "Explore templates",

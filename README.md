@@ -168,9 +168,11 @@ npm run start
 
 ## Ortam değişkenleri
 
-`.env.example`, isteğe bağlı sunucu tarafı AI yapılandırmasını gösterir. AI özelliklerini kullanacaksanız dosyayı `.env.local` olarak kopyalayıp `GEMINI_API_KEY` değerini yerel ortamınızda ayarlayın. API anahtarını kaynak koda, README'ye veya `NEXT_PUBLIC_` değişkenlerine koymayın.
+`.env.example`, isteğe bağlı sunucu tarafı AI yapılandırmasını gösterir. AI özelliklerini kullanacaksanız dosyayı `.env.local` olarak kopyalayıp `GEMINI_API_KEY` değerini yerel ortamınızda ayarlayın. `NEXT_PUBLIC_SITE_URL` canonical URL, sitemap ve structured data için isteğe bağlı üretim origin'ini belirler; varsayılan değer `https://kariyol.vercel.app` şeklindedir. API anahtarını kaynak koda, README'ye veya `NEXT_PUBLIC_` değişkenlerine koymayın.
 
 ```dotenv
+# Optional. Must be an HTTPS origin without a path.
+NEXT_PUBLIC_SITE_URL=https://kariyol.vercel.app
 GEMINI_API_KEY=your_api_key_here
 GEMINI_MODEL=gemini-3.5-flash-lite
 GEMINI_COMPLEX_MODEL=gemini-2.5-flash
@@ -328,9 +330,11 @@ npm run start
 
 ### Environment variables
 
-`.env.example` documents the optional server-side AI settings. To enable AI, copy it to `.env.local` and set `GEMINI_API_KEY` locally. Never commit a real key or expose it through a `NEXT_PUBLIC_` variable.
+`.env.example` documents the optional server-side AI settings. To enable AI, copy it to `.env.local` and set `GEMINI_API_KEY` locally. `NEXT_PUBLIC_SITE_URL` optionally sets the canonical origin used by metadata, the sitemap, and structured data; the default is `https://kariyol.vercel.app`. Never commit a real key or expose it through a `NEXT_PUBLIC_` variable.
 
 ```dotenv
+# Optional. Must be an HTTPS origin without a path.
+NEXT_PUBLIC_SITE_URL=https://kariyol.vercel.app
 GEMINI_API_KEY=your_api_key_here
 GEMINI_MODEL=gemini-3.5-flash-lite
 GEMINI_COMPLEX_MODEL=gemini-2.5-flash

@@ -1,12 +1,48 @@
 import type { Metadata, Viewport } from "next";
 import { AppProvider } from "@/components/providers/app-provider";
+import { isPreviewDeployment, siteUrl } from "@/lib/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Kariyol — Kariyerinizde güvenli bir yol.",
+  metadataBase: siteUrl,
+  title: {
+    default: "Ücretsiz CV Hazırlama ve Oluşturma | Kariyol",
+    template: "%s | Kariyol",
+  },
   description:
-    "Özgeçmişiniz, sizin kontrolünüzde. Üyelik olmadan CV hazırlayın, profesyonel PDF olarak indirin; verileriniz cihazınızda kalsın.",
+    "Ücretsiz CV oluşturun, 10 profesyonel şablonu deneyin ve özgeçmişinizi PDF indirin. Hesap gerekmez; CV'niz varsayılan olarak cihazınızda kalır.",
   applicationName: "Kariyol",
+  openGraph: {
+    type: "website",
+    locale: "tr_TR",
+    siteName: "Kariyol",
+    title: "Ücretsiz CV Hazırlama ve Oluşturma | Kariyol",
+    description:
+      "Ücretsiz CV oluşturun, profesyonel şablonlarda düzenleyin ve PDF indirin. Hesap gerekmez; CV'niz varsayılan olarak cihazınızda saklanır.",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Kariyol — ücretsiz CV hazırlama ve oluşturma",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Ücretsiz CV Hazırlama ve Oluşturma | Kariyol",
+    description:
+      "Ücretsiz CV oluşturun, profesyonel şablonlarda düzenleyin ve PDF indirin.",
+    images: ["/opengraph-image"],
+  },
+  robots: {
+    index: !isPreviewDeployment,
+    follow: true,
+    googleBot: {
+      index: !isPreviewDeployment,
+      follow: true,
+    },
+  },
   icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
 };
 
