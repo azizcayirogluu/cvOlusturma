@@ -50,7 +50,8 @@ Kariyol; CV oluşturma, düzenleme, canlı A4 önizleme ve PDF dışa aktarma ad
 | CV editörü (masaüstü) | CV editörü (mobil) |
 | :---: | :---: |
 | ![Masaüstü CV editörü](<img width="1851" height="276" alt="kariyol vercel app_cv_7a8b9e63-d8bb-4dfe-86ce-45723e92b2e8" src="https://github.com/user-attachments/assets/59111385-fb73-4e99-8d60-b40633453dcc" />
-) | ![Mobil CV editörü](docs/screenshots/cv-editor-mobile.png) |
+ | ![Mobil CV editörü](<img width="1320" height="2868" alt="kariyol vercel app_cv_7a8b9e63-d8bb-4dfe-86ce-45723e92b2e8(iPhone 16 Pro Max)" src="https://github.com/user-attachments/assets/630a3c91-2c89-4e80-bc09-e905c60c1272" />
+ |
 
 <details>
 <summary><strong>Diğer ekranlar</strong></summary>
