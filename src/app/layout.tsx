@@ -21,7 +21,7 @@ export const metadata: Metadata = {
       "Ücretsiz CV oluşturun, profesyonel şablonlarda düzenleyin ve PDF indirin. Hesap gerekmez; CV'niz varsayılan olarak cihazınızda saklanır.",
     images: [
       {
-        url: "/opengraph-image",
+        url: "/og-image.png",
         width: 1200,
         height: 630,
         alt: "Kariyol — ücretsiz CV hazırlama ve oluşturma",
@@ -33,7 +33,12 @@ export const metadata: Metadata = {
     title: "Ücretsiz CV Hazırlama ve Oluşturma | Kariyol",
     description:
       "Ücretsiz CV oluşturun, profesyonel şablonlarda düzenleyin ve PDF indirin.",
-    images: ["/opengraph-image"],
+    images: [
+      {
+        url: "/og-image.png",
+        alt: "Kariyol — ücretsiz CV hazırlama ve oluşturma",
+      },
+    ],
   },
   robots: {
     index: !isPreviewDeployment,
